@@ -1,0 +1,31 @@
+{
+  "name": "mithra",
+  "author": "Santiago Rui",
+  "version": "0.3.0",
+  "description": "Mithra AI Framework — modular, proportional, and reusable instructions for AI development agents.",
+  "bin": {
+    "mithra": "bin/mithra.js"
+  },
+  "main": "lib/core.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "assets",
+    "bin",
+    "lib",
+    "mithra",
+    "skills"
+  ],
+  "keywords": [
+    "ai-agents",
+    "opencode",
+    "claude-code",
+    "developer-tools",
+    "cli"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "smoke": "bash test/smoke.sh"
+  }
+}
