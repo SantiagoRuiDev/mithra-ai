@@ -3,6 +3,9 @@
 # Generated code bundles (repomix)
 repomix-output.xml
 
+# Landing page (local, deployable separately — not part of the framework repo)
+docs-web/
+
 # Dependencies
 node_modules/
 
