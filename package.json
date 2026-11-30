@@ -1,6 +1,5 @@
 {
-  "name": "mithra",
-  "author": "Santiago Rui",
+  "name": "mithra-ai",
   "version": "0.3.0",
   "description": "Mithra AI Framework — modular, proportional, and reusable instructions for AI development agents.",
   "bin": {
@@ -9,6 +8,14 @@
   "main": "lib/core.js",
   "engines": {
     "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SantiagoRuiDev/mithra-ai.git"
+  },
+  "homepage": "https://github.com/SantiagoRuiDev/mithra-ai#readme",
+  "bugs": {
+    "url": "https://github.com/SantiagoRuiDev/mithra-ai/issues"
   },
   "files": [
     "assets",
@@ -21,6 +28,9 @@
     "ai-agents",
     "opencode",
     "claude-code",
+    "codex",
+    "cursor",
+    "agentic",
     "developer-tools",
     "cli"
   ],

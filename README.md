@@ -101,7 +101,7 @@ Requirements: Node.js 18+ and pnpm.
 ### 1. Install into an existing project
 
 ```sh
-pnpm dlx mithra init        # or: pnpm add -g mithra && mithra init
+pnpm dlx mithra-ai init        # or: pnpm add -g mithra-ai && mithra init
 ```
 
 `init` detects the stack, prefills validation commands (pnpm first) and opens an interactive module selector (profile defaults preselected; `core` and `git` are always included). In non-TTY environments:
