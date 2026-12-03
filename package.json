@@ -1,6 +1,6 @@
 {
   "name": "mithra-ai",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Mithra AI Framework — modular, proportional, and reusable instructions for AI development agents.",
   "bin": {
     "mithra": "bin/mithra.js"

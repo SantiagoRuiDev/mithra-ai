@@ -30,7 +30,9 @@ function banner() {
 function printBanner() {
   const art = banner();
   const width = process.stdout.columns || 80;
-  if (art && width >= 66) out(art);
+  // only print when the terminal can hold the widest art line (no wrapping)
+  const artWidth = Math.max(...art.split("\n").map((l) => l.length));
+  if (art && width >= artWidth) out(art);
 }
 
 function printInitBanner() {
@@ -39,11 +41,12 @@ function printInitBanner() {
       .readFileSync(path.join(__dirname, "..", "assets", "banner-init.txt"), "utf8")
       .trimEnd();
     const width = process.stdout.columns || 80;
-    if (art && width >= 40) {
-      out(art);
-      out(`  Initialize Mithra AI Framework — v${VERSION}`);
-      out("");
-    }
+    // the art only prints when the terminal can hold it (no wrapping); the
+    // version line always prints
+    const artWidth = Math.max(...art.split("\n").map((l) => l.length));
+    if (art && width >= artWidth) out(art);
+    out(`  Initialize Mithra AI Framework — v${VERSION}`);
+    out("");
   } catch {
     /* missing banner: init continues without it */
   }
@@ -215,7 +218,8 @@ async function cmdInit({ flags }) {
   out(`Mithra initialized (profile: ${cfg.profile}).`);
   out(`  active modules: ${cfg.modules.join(", ")}`);
   out(`  installed skills: ${installedSkills}`);
-  out(`  agent(s): ${cfg.agents.join(", ")} · verify with \`mithra validate\` · adjust with \`mithra module pick\``);
+  out(`  agent(s): ${cfg.agents.join(", ")}`);
+  out(`  verify with \`mithra validate\` · adjust with \`mithra module pick\``);
 }
 
 function printSkillsSync(res) {

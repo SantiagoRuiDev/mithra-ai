@@ -3,7 +3,7 @@
 // SSR / no-JS / reduced-motion render the final state directly.
 const lines = [
   { cls: "t-cmd", text: "$ pnpm dlx mithra-ai init" },
-  { cls: "t-dim", text: "  Initialize Mithra AI Framework — v0.3.0" },
+  { cls: "t-dim", text: "  Initialize Mithra AI Framework — v0.3.1" },
   { cls: "t-dim", text: "" },
   { cls: "t-mute", text: "  detected stack: package.json (pnpm)" },
   { cls: "t-mute", text: "  validation: pnpm test · pnpm run lint · pnpm run typecheck" },

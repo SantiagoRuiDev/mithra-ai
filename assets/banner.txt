@@ -1,35 +1,17 @@
-                                       CBABABABC
-                                     BBBBBBBBBBBBB
-                                   CBBBBBBBBBBBBBBC
-                                  BABBBBBBBBBBBBBBB
-                                 BBBBBABBBBBBBBBBBF
-                                CBBBBBBBABBACBCBB
-                               BBBBBBBBBBBBBBBBBBBB
-                              BBBBBBBBBBBBBBBBBBBBBBB
-                            BBBBBBBBBBBBBBBBBBBBBBBBBBB
-                           CBBBBBBBBBBBBBBBBBBBBBBBBBBBB
-                          CBBBBBBBBBB CC B B BBBBCBBBBBBB
-                          BBBBBAB CDC BBCBBCC CB BCEBBABBC
-                         BBBC CAD CABDC      BCDBBBBBBCBABB
-                        BBD BBCBBBA             DBBB BBBDBB
-                        B BBCBBCB            BBABB BBBBBCABB
-                       BBBBBBBBDBCBABBBB   BBBBBBBABBBBBBBBCB
-                       BABBBBBBBBBABBBAC  CBBBCCBBBBBBBBBBBBB
-                     F F ACABBCBDF        BC   CABBDBACBACABC
-                     BBCBBBBCB            BC        BBBBBBBBBB
-                    CABCBBBBCC             C        BBBBBBBCAB
-                     BDBBBABBB        EBBBBBC      BBBBBBBBBBB
-                     BBBBBBBBB        BBBBBBB     BBBBBBBBBBAB
-                      BBBBBBBB         BBEBB     BBBBBBBBBBBB
-                        BBBBBBB     CABBBB CBB  BCBBBBBBBBBBC
-                        CBBBBBB        BBBBBB  BBBBBBBBBBBBBAC
-                         BBBBBBB              BBBBBBBBBBBBBBB
-                           BBBBBBBBB        BBBBBBBBBBBBBBBB
-                            BB   BBBBBBBBBBBBBBBBBBBBBBBBBB
-                      CABBBBBBC   BBBBBBBBBBBBBBBBBBBBB B
-                 BABBBBBBBBBBBBBB   BBBBBBBBBBBBBBBBBB
-              BBBBBBBBBBBBBBBBBBBBB  BBBBBBBBBBBBBBBB
-                     BBBBBBBBBBBBBBBB BBBBBBBBBBBBBBB
-                         CBBBBBBBBBBBBBB BBBBBBBBBBBBBBB
-                                 CC   BBBBBBBBBBBBBBBBBBB
-                                              AABAABCBBBABE
+@@   @@@   @@
+         @@@  @@@  @@@
+    @@@   @@@ @@@ @@@   @@@
+    @@@@   @@ @@@ @@   @@@@
+ @@   @@@@ @@@@@@@@@ @@@@  @@@
+ @@@@@@ @@@@@@@@@@@@@@@ @@@@@@                      @@      @@@@
+    @@@@@@@@@@@@@@@@@@@@@@            @@@@@   @@@@ @@@   @   @@@                         @@    @@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@        @@@@  @@@@  @@@ @@@@@ @@@@@@  @@@ @@ @@@@@       @@@@    @@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@        @@@@@ @@@@  @@@  @@   @@@@@@@ @@@@@@@@@ @@      @@@@@@   @@@
+       @@@@@@@@@@@@@@@@@               @@@@@@@@@@  @@@ @@@   @@@ @@@ @@@    @@@@@@     @@@@@@   @@@
+   @@@@@@@@@@@@@@@@@@@@@@@@@           @@ @@@ @@@  @@@  @@ @ @@@ @@@ @@@   @@@@@@@    @@  @@@@  @@@
+ @@@@@  @@@ @@@@@@@@@@@  @@@@@        @@@@ @  @@@@ @@@@ @@@@@@@@@@@@@@@@@  @@@@@@@   @@@  @@@@@@@@@@
+ @    @@@@ @@@@@@@@@ @@@@    @
+    @@@@  @@@ @@@ @@@  @@@@
+    @@   @@@  @@@  @@@   @@
+         @@@  @@@  @@@
+          @   @@@   @@
