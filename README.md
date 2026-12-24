@@ -10,11 +10,11 @@ Complexity-proportional rules, GitFlow discipline, agentic code review and deplo
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-pre--release-f59e0b.svg" alt="Pre-release" />
-  <img src="https://img.shields.io/badge/version-0.3.1-8b5cf6.svg" alt="v0.3.1" />
+  <img src="https://img.shields.io/badge/version-0.4.0-8b5cf6.svg" alt="v0.4.0" />
   <img src="https://img.shields.io/badge/node-%3E%3D18-5FA04E.svg?logo=nodedotjs&logoColor=white" alt="Node 18+" />
   <img src="https://img.shields.io/badge/dependencies-0-brightgreen.svg" alt="Zero dependencies" />
-  <img src="https://img.shields.io/badge/modules-10-blue.svg" alt="10 modules" />
-  <img src="https://img.shields.io/badge/skills-23-purple.svg" alt="23 skills" />
+  <img src="https://img.shields.io/badge/modules-11-blue.svg" alt="11 modules" />
+  <img src="https://img.shields.io/badge/skills-26-purple.svg" alt="26 skills" />
   <img src="https://img.shields.io/badge/license-MIT-lightgrey.svg" alt="MIT" />
 </p>
 
@@ -56,10 +56,10 @@ It is not a runner, an orchestrator or a hosted service: it is content plus a th
 | Area | What is included |
 | --- | --- |
 | **Core behavior** | Prompt evaluation, three-level complexity classification (simple / medium / complex), base workflow with golden rules, always in context via the generated `AGENTS.md`. |
-| **Modules (load on demand)** | `intake` (declared context sources, always on) · `odd` (specs when decisions outlive the session) · `tdd` (tests first, root-cause debugging) · `ui` (UI/UX verification, accessibility) · `seo` (discoverability: SEO, structured data, AI visibility) · `security` (auth, payments, secrets) · `devops` (pipelines, migrations, deploy observation) · `git` (branch discipline, always on) · `marketing` (opt-in: landing copy, conversion, signup/onboarding flows, launches, content, email). |
+| **Modules (load on demand)** | `intake` (declared context sources, always on) · `docs` (README + /docs design, always on) · `odd` (specs when decisions outlive the session) · `tdd` (tests first, root-cause debugging) · `ui` (UI/UX verification, accessibility) · `seo` (discoverability: SEO, structured data, AI visibility) · `security` (auth, payments, secrets) · `devops` (pipelines, migrations, deploy observation) · `git` (branch discipline, always on) · `marketing` (opt-in: landing copy, conversion, signup/onboarding flows, launches, content, email). |
 | **Profiles** | `minimal` (zero ceremony) · `standard` (default balance) · `production` (full rigor) — the profile only ever raises the minimum rigor. |
 | **Roles** | Architect, Tech Lead, Developer, QA, Reviewer, DevOps — activated by risk, not by label; lenses for independent review on large deliveries. |
-| **Skills (23)** | Mithra-authored: `context-intake`, `spec-delta`, `api-design`, `tdd-cycle`, `systematic-debugging`, `ui-ux-verify`, `accessibility-audit`, `security-audit`, `infra-deploy`, `git-flow`. Vendored from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT): `seo-audit`, `schema`, `site-architecture`, `ai-seo`, `programmatic-seo`, `content-strategy`, `emails`, `cold-email`, `copywriting`, `cro`, `signup`, `onboarding`, `launch`. Installed only for enabled modules; never overwriting project-local versions. |
+| **Skills (26)** | Mithra-authored: `context-intake`, `readme-design`, `spec-delta`, `api-design`, `tdd-cycle`, `systematic-debugging`, `ui-ux-verify`, `accessibility-audit`, `security-audit`, `infra-deploy`, `git-flow`. Vendored from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT): `seo-audit`, `schema`, `site-architecture`, `ai-seo`, `programmatic-seo`, `content-strategy`, `emails`, `cold-email`, `copywriting`, `cro`, `signup`, `onboarding`, `launch`. Vendored from [obra/superpowers](https://github.com/obra/superpowers) (MIT): `brainstorming`, `writing-plans`. Installed only for enabled modules; never overwriting project-local versions. |
 | **Git discipline** | GitFlow as default model (detecting the repo's own convention first), feature/release/hotfix paths, PR babysitting until green, human-authorized merges. |
 | **Context intake** | Every task starts from the project's declared sources (`.agent/context-sources.md`): which docs are authoritative and which MCP servers are enabled or discarded — so the agent never queries unrelated Notions, Trellos or ERPs. Declared once, consulted always. |
 | **ASF pipeline** | Human defines the outcome → agent implements → validates → babysits the PR → risk-gated review → human-authorized deploy with post-deploy observation → production feedback as proposals. |
@@ -132,10 +132,10 @@ pnpm run smoke                     # end-to-end test over a fake project
 
 ## Current status
 
-Mithra is a **pre-release (v0.3.1)**. Implemented and covered by the smoke test:
+Mithra is a **pre-release (v0.4.0)**. Implemented and covered by the smoke test:
 
 - CLI: init, update with customization lock, profiles, module/agent/skill management, validation, clean uninstall.
-- 10 modules, 23 skills (13 vendored under MIT from coreyhaines31/marketingskills — see `docs/THIRD-PARTY.md`), 3 profiles, 4 agent adapters.
+- 11 modules, 26 skills (15 vendored under MIT: 13 from coreyhaines31/marketingskills and `brainstorming` + `writing-plans` from obra/superpowers — see `docs/THIRD-PARTY.md`), 3 profiles, 4 agent adapters.
 - SEO and accessibility as default build quality in standard/production profiles.
 - Git discipline always on (git-flow skill), ASF pipeline rules documented (`docs/CORE.md` §9).
 
