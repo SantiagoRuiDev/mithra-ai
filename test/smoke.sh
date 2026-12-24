@@ -19,13 +19,14 @@ OUT=$($CLI init 2>&1)
 echo "$OUT" | grep -q "Initialize Mithra AI Framework"
 if echo "$OUT" | grep -qE "^  [+·] "; then echo "FAIL: init must not list files"; exit 1; fi
 if echo "$OUT" | grep -qE "generated$"; then echo "FAIL: init must not announce generated files"; exit 1; fi
-echo "$OUT" | grep -q "active modules: core, intake, git, odd, tdd, seo, ui, security"
-echo "$OUT" | grep -q "installed skills: 14"
+echo "$OUT" | grep -q "active modules: core, intake, git, docs, odd, tdd, seo, ui, security"
+echo "$OUT" | grep -q "installed skills: 17"
 test -f .mithra/config.yaml
 test -f .mithra/core/CLASSIFICATION.md
 test -f .mithra/modules/odd.md
 test -f .mithra/modules/git.md
 test -f .mithra/modules/intake.md
+test -f .mithra/modules/docs.md
 test -f .mithra/modules/seo.md
 test -f .mithra/modules/marketing.md
 test -f .mithra/roles/devops.md
@@ -38,6 +39,12 @@ test -f .opencode/skills/systematic-debugging/SKILL.md
 test -f .opencode/skills/systematic-debugging/root-cause-tracing.md
 test -f .opencode/skills/git-flow/SKILL.md
 test -f .opencode/skills/context-intake/SKILL.md
+test -f .opencode/skills/readme-design/SKILL.md
+test -f .opencode/skills/readme-design/references/mermaid-diagrams.md
+test -f .opencode/skills/brainstorming/SKILL.md
+test -f .opencode/skills/brainstorming/builder-check-prompt.md
+test -f .opencode/skills/brainstorming/scripts/server.cjs
+test -f .opencode/skills/writing-plans/SKILL.md
 test -f .opencode/skills/seo-audit/SKILL.md
 test -f .opencode/skills/seo-audit/references/rankings-push.md
 test -f .opencode/skills/schema/SKILL.md
@@ -144,6 +151,7 @@ if grep -q "^  - seo" .mithra/config.yaml; then echo "FAIL: minimal should drop 
 if grep -q "^  - ui" .mithra/config.yaml; then echo "FAIL: minimal should drop ui"; exit 1; fi
 grep -q "^  - git" .mithra/config.yaml # branch discipline and intake stay on in every profile
 grep -q "^  - intake" .mithra/config.yaml
+grep -q "^  - docs" .mithra/config.yaml
 echo "ok profiles"
 
 # 9. skills: list, restore, preserve
@@ -177,6 +185,9 @@ test ! -e .opencode/skills/spec-delta/SKILL.md                             # Mit
 test ! -e .opencode/skills/api-design/SKILL.md
 test ! -e .opencode/skills/git-flow/SKILL.md
 test ! -e .opencode/skills/context-intake/SKILL.md
+test ! -e .opencode/skills/readme-design/SKILL.md
+test ! -e .opencode/skills/brainstorming/SKILL.md
+test ! -e .opencode/skills/writing-plans/SKILL.md
 test ! -e .opencode/skills/seo-audit/SKILL.md
 test ! -e .opencode/skills/accessibility-audit/SKILL.md
 test ! -e .opencode/skills/content-strategy/SKILL.md

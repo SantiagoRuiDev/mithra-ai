@@ -97,17 +97,18 @@ Fine-tuning in `config.yaml`: `review.level` (`always | when-risky | off`), `com
 
 | Module | Read when… | Skills it activates |
 |--------|------------|---------------------|
-| `odd` | medium/complex touching contracts or architecture · ambiguous requirements · explicit spec request | spec-delta, api-design |
+| `odd` | medium/complex touching contracts or architecture · ambiguous requirements · explicit spec request | spec-delta, api-design, brainstorming, writing-plans |
 | `tdd` | non-trivial logic · reproducible bug · consumable contracts | tdd-cycle, systematic-debugging |
 | `ui` | any visible UI change · user-decision flows · closing a non-trivial UI change | ui-ux-verify |
 | `security` | auth/tenancy · payments · entry points · secrets | security-audit |
 | `devops` | pipeline changes · Docker/compose/migrations · build/deploy problems | infra-deploy |
 | `git` | any task ending in a commit/branch/merge/PR/tag · deciding feature vs release vs hotfix | git-flow |
 | `intake` | starting a new task before planning or implementing · searching tickets/specs/context | context-intake |
+| `docs` | creating or rewriting README.md or `/docs` markdowns (architecture, onboarding, self-hosting) · presenting a project · a change that alters what the docs claim | readme-design |
 | `seo` | any new page/route in a web project · metadata, sitemaps, canonicals · explicit audit or AI-visibility request | seo-audit, schema, site-architecture, ai-seo, programmatic-seo |
 | `marketing` | landing/pricing copy · conversion diagnosis · signup/onboarding flows · launch GTM · content planning · email flows · cold outbound | copywriting, cro, signup, onboarding, launch, content-strategy, emails, cold-email |
 
-Each module declares its skills in `.mithra/modules/<id>.md` frontmatter; only read when the trigger applies. 23 predefined skills total (13 vendored from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) under MIT — see `docs/THIRD-PARTY.md` — plus 1 Mithra-authored `accessibility-audit`); installed only for enabled modules (`git` and `intake` in every profile; `seo` and `ui` default in standard/production; `marketing` opt-in).
+Each module declares its skills in `.mithra/modules/<id>.md` frontmatter; only read when the trigger applies. 26 predefined skills total (15 vendored under MIT — 13 from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) plus `brainstorming` and `writing-plans` from [obra/superpowers](https://github.com/obra/superpowers), see `docs/THIRD-PARTY.md` — plus Mithra-authored `accessibility-audit` and `readme-design`); installed only for enabled modules (`git`, `intake`, and `docs` in every profile; `seo` and `ui` default in standard/production; `marketing` opt-in).
 
 ## 7. Honest design note
 

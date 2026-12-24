@@ -73,6 +73,7 @@
           <dl class="grid">
             <div class="contents"><dt><code>intake</code></dt><dd>declared context sources, consulted first on every task</dd></div>
             <div class="contents"><dt><code>git</code></dt><dd>branch discipline from the first task — GitFlow by default</dd></div>
+            <div class="contents"><dt><code>docs</code></dt><dd>README + /docs design: first screen, Mermaid diagrams, install guides</dd></div>
             <div class="contents"><dt><code>odd</code></dt><dd>one-page deltas when a decision must outlive the session</dd></div>
             <div class="contents"><dt><code>tdd</code></dt><dd>test-first where logic pays for it, root-cause debugging</dd></div>
             <div class="contents"><dt><code>seo</code></dt><dd>every page ships discoverable: meta, headings, schema</dd></div>
@@ -103,7 +104,7 @@
             <div><dt><code>mithra profile &lt;name&gt;</code></dt><dd>minimal | standard | production — the profile only raises the minimum rigor</dd></div>
             <div><dt><code>mithra module enable &lt;id&gt;</code></dt><dd>enable modules; their skills install with them</dd></div>
             <div><dt><code>mithra agent add &lt;id&gt;</code></dt><dd>opencode, claude-code, codex, cursor</dd></div>
-            <div><dt><code>mithra skills list</code></dt><dd>23 predefined skills, installed per enabled module</dd></div>
+            <div><dt><code>mithra skills list</code></dt><dd>26 predefined skills, installed per enabled module</dd></div>
             <div><dt><code>mithra validate</code></dt><dd>validate config, module dependencies and installed skills</dd></div>
             <div><dt><code>mithra remove</code></dt><dd>uninstall everything Mithra installed, preserving your work</dd></div>
           </dl>
