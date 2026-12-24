@@ -10,7 +10,7 @@ Complexity-proportional rules, GitFlow discipline, agentic code review and deplo
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-pre--release-f59e0b.svg" alt="Pre-release" />
-  <img src="https://img.shields.io/badge/version-0.3.1-8b5cf6.svg" alt="v0.3.1" />
+  <img src="https://img.shields.io/badge/version-0.4.0-8b5cf6.svg" alt="v0.4.0" />
   <img src="https://img.shields.io/badge/node-%3E%3D18-5FA04E.svg?logo=nodedotjs&logoColor=white" alt="Node 18+" />
   <img src="https://img.shields.io/badge/dependencies-0-brightgreen.svg" alt="Zero dependencies" />
   <img src="https://img.shields.io/badge/modules-11-blue.svg" alt="11 modules" />
@@ -132,7 +132,7 @@ pnpm run smoke                     # end-to-end test over a fake project
 
 ## Current status
 
-Mithra is a **pre-release (v0.3.1)**. Implemented and covered by the smoke test:
+Mithra is a **pre-release (v0.4.0)**. Implemented and covered by the smoke test:
 
 - CLI: init, update with customization lock, profiles, module/agent/skill management, validation, clean uninstall.
 - 11 modules, 26 skills (15 vendored under MIT: 13 from coreyhaines31/marketingskills and `brainstorming` + `writing-plans` from obra/superpowers — see `docs/THIRD-PARTY.md`), 3 profiles, 4 agent adapters.
